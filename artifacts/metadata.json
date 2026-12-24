@@ -1,0 +1,94 @@
+{
+  "thesis_title": "Combining Deep Contextual Embeddings and Stylometric Features for Interpretable AI-Generated Urdu Text Detection",
+  "author": "Noor Ali (CIIT/SP24-RCS-006/ISB)",
+  "embedding_model": "google-bert/bert-base-multilingual-cased",
+  "max_length": 256,
+  "pca_dim": 256,
+  "stopword_count": 63,
+  "seed": 42,
+  "n_train": 2873,
+  "n_test": 719,
+  "conditions": {
+    "Normalized": {
+      "label": "Normalized (Recommended — DAC)",
+      "file": "Normalized.joblib",
+      "size_mb": 1.07,
+      "style_count": 20,
+      "hybrid_dims": 15276,
+      "pca_var_pct": 96.33,
+      "svm_c": 1.0,
+      "metrics": {
+        "lr_macro_f1": 0.9082,
+        "lr_accuracy": 0.9082,
+        "lr_cm_tn_fp_fn_tp": [
+          324,
+          35,
+          31,
+          329
+        ],
+        "svm_macro_f1": 0.9082,
+        "svm_accuracy": 0.9082,
+        "svm_cm_tn_fp_fn_tp": [
+          326,
+          33,
+          33,
+          327
+        ]
+      }
+    },
+    "Strict_Artifact_Free": {
+      "label": "Strict Artifact-Free (Robustness Ablation)",
+      "file": "Strict_Artifact_Free.joblib",
+      "size_mb": 1.07,
+      "style_count": 14,
+      "hybrid_dims": 15270,
+      "pca_var_pct": 96.44,
+      "svm_c": 1.0,
+      "metrics": {
+        "lr_macro_f1": 0.8665,
+        "lr_accuracy": 0.8665,
+        "lr_cm_tn_fp_fn_tp": [
+          315,
+          44,
+          52,
+          308
+        ],
+        "svm_macro_f1": 0.8706,
+        "svm_accuracy": 0.8707,
+        "svm_cm_tn_fp_fn_tp": [
+          317,
+          42,
+          51,
+          309
+        ]
+      }
+    },
+    "Raw": {
+      "label": "Original (Raw Benchmark)",
+      "file": "Raw.joblib",
+      "size_mb": 1.07,
+      "style_count": 20,
+      "hybrid_dims": 15276,
+      "pca_var_pct": 96.27,
+      "svm_c": 0.5,
+      "metrics": {
+        "lr_macro_f1": 0.9207,
+        "lr_accuracy": 0.9207,
+        "lr_cm_tn_fp_fn_tp": [
+          333,
+          26,
+          31,
+          329
+        ],
+        "svm_macro_f1": 0.9291,
+        "svm_accuracy": 0.9291,
+        "svm_cm_tn_fp_fn_tp": [
+          332,
+          27,
+          24,
+          336
+        ]
+      }
+    }
+  }
+}
