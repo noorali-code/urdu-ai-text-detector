@@ -1,4 +1,6 @@
+**Live Interactive Detector:** https://urdu-ai-text-detector-evaxs2fhaxaez6gpucwza3.streamlit.app/
 ---
+
 title: AI-Generated Urdu Text Detector
 emoji: 🔍
 colorFrom: blue
