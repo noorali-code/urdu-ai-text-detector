@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Raw datasets & large caches (do NOT commit UHAT CSVs or .npy caches)
+*.csv
+*.npy
+*.npz
+*.pt
+*.pth
+
+# Notebooks checkpoints & OS junk
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Export zips
+*.zip
